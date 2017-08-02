@@ -1,1 +1,1 @@
-Welcome to the WATT wiki!
+# WATT Wiki
