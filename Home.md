@@ -7,3 +7,4 @@
 **Development**
 
 **Documentation**
+* [https://github.com/Samsung/WATT/wiki/Getting Started](https://github.com/Samsung/WATT/wiki/Getting-Started)
