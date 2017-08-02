@@ -1,1 +1,1 @@
-[Home](https://github.com/Samsung/WATT/wiki)
+[**Home**](https://github.com/Samsung/WATT/wiki)
