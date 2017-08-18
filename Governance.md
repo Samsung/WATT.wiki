@@ -50,6 +50,13 @@ Community participants must adhere to these simple rules:
 * Assume people mean well
 * Keep the project open-source friendly by using the mailing list(s) and IRC as the primary communication channels and keeping these open and friendly.
 
+## 3. Decision-making in WATT
+Decisions in the A project are made always at the lowest level possible that is applicable for the decision in question. Decision makers always need to keep in mind the rules of community and the WATT goals and roadmap.
+
+* Individual Contributors are making decisions every time they submit changes in the form of deciding what to implement and how to go about it.
+* Two or more Contributors also make decisions when participating in discussions in the mailing list, on bug or feature reports, in reviewing of commits. Their arguments in why a given decision should be made are part of the consensus that needs to be reached for the decision. At this level, the principle of meritocracy is important, as the opinion of those who have contributed more will be given more weight in the consensus-building.
+* If those Contributors cannot agree and reach consensus on a decision, then A provides for decisions to be made by group of people, avoiding stalemates
+
 
 
 ON GOING
