@@ -57,6 +57,8 @@ Decisions in the A project are made always at the lowest level possible that is 
 * Two or more Contributors also make decisions when participating in discussions in the mailing list, on bug or feature reports, in reviewing of commits. Their arguments in why a given decision should be made are part of the consensus that needs to be reached for the decision. At this level, the principle of meritocracy is important, as the opinion of those who have contributed more will be given more weight in the consensus-building.
 * If those Contributors cannot agree and reach consensus on a decision, then A provides for decisions to be made by group of people, avoiding stalemates
 
+## 4. Code Review
 
-
-ON GOING
+### Reviewing Guidelines
+Code review can be performed by all the members of the project (not just Reviewers and Maintainers). Members can review the code changes and share their opinion by comments.
+Changes are submitted using pull request and only Maintainer or Reviewers should approve or reject the changes.
