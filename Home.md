@@ -6,6 +6,7 @@
 * [Releases](https://github.com/Samsung/WATT/wiki/Releases)
 
 **Development**
+* [Architecture](https://github.com/Samsung/WATT/wiki/Architecture)
 
 **Documentation**
 * [Getting Started](https://github.com/Samsung/WATT/wiki/Getting-Started)
