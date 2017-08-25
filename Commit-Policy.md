@@ -11,13 +11,15 @@ You should add following content to your commit message:
 
 * Description
 
+* Issue ID (If there is an issue number, write a url with the 'Issue:')
+
 * Signed off (You can add the signed-off using git '-s' option)
 
 * Example
 ```
   WATT patch
-
   This is example patch for the WATT
+  Issue: https://github.com/Samsung/WATT/issues/1
 
   Signed-off-by: WATT <watt@samsung.com>
 ```
