@@ -12,3 +12,4 @@
 **Documentation**
 * [Getting Started](https://github.com/Samsung/WATT/wiki/Getting-Started)
 * [Commit Policy](https://github.com/Samsung/WATT/wiki/Commit-Policy)
+* [Members](https://github.com/Samsung/WATT/wiki/Members)
