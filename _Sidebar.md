@@ -3,7 +3,7 @@
 **About**
 * [License](https://github.com/Samsung/WATT/wiki/License)
 * [Governance](https://github.com/Samsung/WATT/wiki/Governance)
-* [Releases Notes](https://github.com/Samsung/WATT/wiki/ReleaseNotes)
+* [Releases Notes](https://github.com/Samsung/WATT/wiki/Release-Notes)
 * [Demo](https://github.com/Samsung/WATT/wiki/Demo)
 
 **Development**
