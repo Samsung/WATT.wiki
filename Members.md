@@ -1,0 +1,6 @@
+* KwangHyuk Kim (hyuki.kim@samsung.com)
+* SangYong Park (sy302.park@samsung.com)
+* Hyunduk Kim (hyunduk.kim@samsung.com)
+* Jinwoo Jeong (jw00.jeong@samsung.com)
+* Hunseop Jeong (hs85.jeong@samsung.com)
+* Wonsuk Jung (ws29.jung@samsung.com)
