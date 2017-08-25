@@ -3,8 +3,6 @@
 
   - Excluding merges, 4 authors have pushed 14 commits to master and 14 commits to all branches. On master, 16 files have changed and there have been 589 additions and 423 deletions.
 
- - ### What's New
-
  - ### Release Notes
    - [Optional testing mechanism is needed for several reasons](https://github.com/Samsung/WATT/pull/18)
    - [Modify launch script to install pip package](https://github.com/Samsung/WATT/pull/21)
