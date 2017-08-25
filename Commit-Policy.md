@@ -1,7 +1,7 @@
 ## Commit policy
 
-We recommend that use a 1 commit for the pull request. If you want to upload many commits in the same pull request.
-Developer or reviewer have to squash commits before merging them.
+We recommend that you make 1 commit for each pull request. If you want to append many commits into the pull request,
+you or reviewer have to squash commits before merging them.
 
 ### Commit message
 
