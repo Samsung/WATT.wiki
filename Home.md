@@ -9,7 +9,7 @@
 **Development**
 * [Architecture](https://github.com/Samsung/WATT/wiki/Architecture)
 
-**Documentation**
+**Contributing**
 * [Getting Started](https://github.com/Samsung/WATT/wiki/Getting-Started)
 * [Commit Policy](https://github.com/Samsung/WATT/wiki/Commit-Policy)
 * [Assigned People](https://github.com/Samsung/WATT/wiki/Assigned-People)
