@@ -45,3 +45,5 @@ To merge your pull request, you have to get approved by reviewers.
 - Kwanghyuk-Kim
 - sy302-park
 - ws29jung
+
+To See full contributing document, refer to [CONTRIBUTING.md](https://github.com/Samsung/WATT/blob/master/CONTRIBUTING.md)
