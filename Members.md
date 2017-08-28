@@ -1,6 +1,6 @@
 * HunseopJeong (hs85.jeong@samsung.com)
 * hyundukkim (hyunduk.kim@samsung.com)
-* Jw00(jw00.jeong@samsung.com)
+* Jw00 (jw00.jeong@samsung.com)
 * Kwanghyuk-Kim (hyuki.kim@samsung.com)
 * sy302-park (sy302.park@samsung.com)
 * ws29jung (ws29.jung@samsung.com)
