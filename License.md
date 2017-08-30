@@ -4,10 +4,11 @@ WATT is open source software under the [Apache 2.0 license](https://www.apache.o
 
 > Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
 
-1. Third party opensource projects that are used in WATT follows there own License
 
-   1. [brackets](http://brackets.io/): MIT License V2 
-   1. [Emscripten](http://kripken.github.io/emscripten-site/): MIT License V2 
-   1. [Font-Awesome](http://fontawesome.io/): SIL Open Font License 1.1
-   1. [Web IDL binder](https://github.com/Samsung/WATT/blob/master/tools/WebIDLBinder): Mozilla Public License 2.0
-      1. [Python Lex-Yacc](http://www.dabeaz.com/ply/): BSD 2.0 
+Third party opensource projects that are used in WATT follows there own License
+
+   - [brackets](http://brackets.io/): [MIT License V2](opensource.org/licenses/MIT)
+   - [Emscripten](http://kripken.github.io/emscripten-site/): [MIT License V2](opensource.org/licenses/MIT)
+   - [Font-Awesome](http://fontawesome.io/): SIL Open Font License 1.1
+   - [Web IDL binder](https://github.com/Samsung/WATT/blob/master/tools/WebIDLBinder): Mozilla Public License 2.0
+      - [Python Lex-Yacc](http://www.dabeaz.com/ply/): BSD 2.0 
