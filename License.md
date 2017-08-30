@@ -9,6 +9,6 @@ Third party opensource projects that are used in WATT follows there own License
 
    - [**brackets**](http://brackets.io/) licensed under [MIT License](opensource.org/licenses/MIT)
    - [**Emscripten**](http://kripken.github.io/emscripten-site/) licensed under [MIT License](opensource.org/licenses/MIT)
-   - [**Font-Awesome**](http://fontawesome.io/) licensed under SIL Open Font License 1.1
-   - [**Web IDL binder**](https://github.com/Samsung/WATT/blob/master/tools/WebIDLBinder) licensed under Mozilla Public License 2.0
-      - [**Python Lex-Yacc**](http://www.dabeaz.com/ply/) licensed under BSD 2.0 
+   - [**Font-Awesome**](http://fontawesome.io/) licensed under [SIL Open Font License 1.1](https://opensource.org/licenses/OFL-1.1)
+   - [**Web IDL binder**](https://github.com/Samsung/WATT/blob/master/tools/WebIDLBinder) licensed under [Mozilla Public License 2.0](https://www.mozilla.org/en-US/MPL/2.0/)
+      - [**Python Lex-Yacc**](http://www.dabeaz.com/ply/) licensed under [The 3-Clause BSD License](https://opensource.org/licenses/BSD-3-Clause)
