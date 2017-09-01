@@ -1,3 +1,21 @@
+## Release Note: 0.5.1
+- ### Overview
+
+  - Excluding merges, 3 authors have pushed 11 commits to master and 11 commits to all branches. On master, 51 files have changed and there have been 2,053 additions and 34 deletions.
+
+ - ### Release Notes
+   - [Add unit test for /routes/brackets-ext.js](https://github.com/Samsung/WATT/pull/37)
+   - [Use constant variables for OS Names](https://github.com/Samsung/WATT/pull/36)
+   - [Change script to install NaCl SDK](https://github.com/Samsung/WATT/pull/33)
+   - [Add test cases for app.js](https://github.com/Samsung/WATT/pull/32)
+   - [Fix permission denied issue](https://github.com/Samsung/WATT/pull/30)
+   - [Support PWE extension](https://github.com/Samsung/WATT/pull/31)
+   - [Fix build error for grunt build on brackets_server](https://github.com/Samsung/WATT/pull/29)
+   - [Connect travis-ci to check build status](https://github.com/Samsung/WATT/pull/24)
+   - [Revert "Apply csslint rule to allow IDs in selectors"](https://github.com/Samsung/WATT/pull/28)
+   - [Apply csslint rule to allow IDs in selectors](https://github.com/Samsung/WATT/pull/26)
+   - [Improve test coverage of /routes/index.js](https://github.com/Samsung/WATT/pull/25)
+
 ## Release Note: 0.5.0
 - ### Overview
 
