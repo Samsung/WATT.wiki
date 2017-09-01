@@ -1,7 +1,7 @@
 ## Release Note: 0.5.1
-- ### Overview
+ - ### Overview
 
-  - Excluding merges, 3 authors have pushed 11 commits to master and 11 commits to all branches. On master, 51 files have changed and there have been 2,053 additions and 34 deletions.
+   - Excluding merges, 3 authors have pushed 11 commits to master and 11 commits to all branches. On master, 51 files have changed and there have been 2,053 additions and 34 deletions.
 
  - ### Release Notes
    - [Add unit test for /routes/brackets-ext.js](https://github.com/Samsung/WATT/pull/37)
@@ -17,9 +17,9 @@
    - [Improve test coverage of /routes/index.js](https://github.com/Samsung/WATT/pull/25)
 
 ## Release Note: 0.5.0
-- ### Overview
+ - ### Overview
 
-  - Excluding merges, 4 authors have pushed 14 commits to master and 14 commits to all branches. On master, 16 files have changed and there have been 589 additions and 423 deletions.
+   - Excluding merges, 4 authors have pushed 14 commits to master and 14 commits to all branches. On master, 16 files have changed and there have been 589 additions and 423 deletions.
 
  - ### Release Notes
    - [Optional testing mechanism is needed for several reasons](https://github.com/Samsung/WATT/pull/18)
