@@ -1,3 +1,20 @@
+## Release Note: 0.5.2
+ - ### Overview
+
+   - Excluding merges, 2 authors have pushed 11 commits to master and 11 commits to all branches. On master, 218 files have changed and there have been 32,992 additions and 234 deletions. 
+
+ - ### Release Notes
+   - [Fix 'pip install' error on travis](https://github.com/Samsung/WATT/pull/49)
+   - [Add checkbox to create empty project](https://github.com/Samsung/WATT/pull/47)
+   - [Support large file uploading](https://github.com/Samsung/WATT/pull/45)
+   - [Add Hello World NaCl sample](https://github.com/Samsung/WATT/pull/46)
+   - [Add pepper.js to convert NaCl to WASM](https://github.com/Samsung/WATT/pull/34)
+   - [Integrate with importfile and download extension](https://github.com/Samsung/WATT/pull/43)
+   - [Show loading dialog when packaging wgt file](https://github.com/Samsung/WATT/pull/42)
+   - [Fix the define of 'into folder'](https://github.com/Samsung/WATT/pull/41)
+   - [Fix help.out not found issue](https://github.com/Samsung/WATT/pull/40)
+   - [Implement copy, cut and paste](https://github.com/Samsung/WATT/pull/38)
+
 ## Release Note: 0.5.1
  - ### Overview
 
