@@ -1,3 +1,14 @@
+## Release Note: 0.5.3
+ - ### Overview
+
+   - Excluding merges, 3 authors have pushed 6 commits to master and 6 commits to all branches. On master, 7 files have changed and there have been 182 additions and 43 deletions.
+
+ - ### Release Notes
+   - [Replace chai.request to agent on bracketsTest.js](https://github.com/Samsung/WATT/pull/52)
+   - [Add unit test for /routes/brackets.js](https://github.com/Samsung/WATT/pull/35)
+   - [fixup! Support API outline for WASM idls](https://github.com/Samsung/WATT/pull/51)
+   - [Add implementation to support unit test on travis-ci](https://github.com/Samsung/WATT/pull/48)
+
 ## Release Note: 0.5.2
  - ### Overview
 
