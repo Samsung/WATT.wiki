@@ -1,3 +1,10 @@
+## Release Note: 0.6.0
+- WAST -> WASM translation
+- fixes and improvements
+
+Known issues:
+- incorrect reference to 'https://github.com/adobe/CodeMirror2.git' repository
+
 ## Release Note: 0.5.3
  - ### Overview
 
